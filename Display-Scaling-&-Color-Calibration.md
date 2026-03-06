@@ -1,6 +1,6 @@
 The Lenovo IdeaPad Slim 3 features a 1200p display that often looks too small at 100% scaling. Additionally, the 45% NTSC panel requires specific color tuning to avoid washed-out or clipped colors.
 
-### 3A. Environment Scaling Policy
+### A. Environment Scaling Policy
 To prevent blurry icons in various menus when using fractional scaling, we need to set a specific rounding policy in the system environment.
 
 1. **Open File:** Open `/etc/environment` in **Kate**.
@@ -12,7 +12,7 @@ To prevent blurry icons in various menus when using fractional scaling, we need 
 
 <br>
 
-### 3B. Fixing SDDM Scaling (Login Screen)
+### B. Fixing SDDM Scaling (Login Screen)
 By default, the SDDM login screen ignores your 125% scaling and renders at 100%, making everything look tiny. Since the configuration files are in system directories, we will use `kio-admin` to manage them easily.
 
 #### 1. Gaining Admin Access
@@ -42,7 +42,7 @@ We need to force the Qt environment to scale the greeter.
 
 <br>
 
-### 3C. KDE Plasma Display Settings
+### C. KDE Plasma Display Settings
 For the best balance of workspace and readability on this 14-inch screen, use the following settings in **System Settings** > **Display & Monitor**:
 
 1. **Resolution Scaling:** Set to 125%.
