@@ -1,6 +1,6 @@
 For running a Windows VM with near-native performance, we will use KVM (Kernel-based Virtual Machine) and Virt-Manager. This setup is restricted to x86_64 architecture to keep the installation minimal and efficie
 
-### 10A. Setting up QEMU/KVM
+### A. Setting up QEMU/KVM
 
 We will install only the necessary components for x86_64 architecture to keep the system lean.
 
@@ -60,7 +60,7 @@ sudo systemctl disable libvirt-guests.service libvirtd.service && sudo systemctl
 
 <br>
 
-### 10B. Installing a Windows VM (Official Windows 10)
+### B. Installing a Windows VM (Official Windows 10)
 
 This setup uses VirtIO drivers for near-native performance.
 
