@@ -1,6 +1,4 @@
-# Welcome to debian-pig
-
-This guide is sequential. If you are starting from a fresh OS install, it is recommended to follow the order.
+### This guide is sequential. If you are starting from a fresh OS install, it is recommended to follow the order.
 
 ---
 
