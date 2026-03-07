@@ -4,17 +4,7 @@ This repository is a curated, post-installation guide for **Debian 13 (Trixie)**
 
 The goal is to transform a vanilla Debian installation into a responsive, efficient, and refined **KDE Plasma** desktop environment on **Wayland**.
 
----
-
 This guide is sequential. If you are starting from a fresh OS install, it is recommended to follow the order.
-
----
-
-### Notable Optimizations
-* **Color Accuracy:** Fixes for Brave browser color clipping on Wayland.
-* **Productivity:** Custom Right-Click menu actions for Firefox-ESR.
-* **Performance:** Hardware-specific tweaks for hybrid Intel P-core/E-core architectures.
-* **Battery Life:** Modern power management configurations.
 
 ---
 
